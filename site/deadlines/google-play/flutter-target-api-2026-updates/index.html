@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>New Flutter apps and updates must target API 36 | warnahead</title>
+    <meta name="description" content="Google Play: New Flutter apps and updates must target API 36. 2026-08-31.">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="alternate" type="application/atom+xml" title="warnahead: dataset changes" href="/feed.xml">
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="/"><svg class="brand-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#1e293b"/><path d="M32 10.24 L56.32 52.48 L7.68 52.48 Z" fill="#e0a526"/><rect x="29.76" y="24.32" width="4.48" height="15.36" fill="#1e293b"/><rect x="29.76" y="42.88" width="4.48" height="4.48" fill="#1e293b"/></svg><span class="wordmark">warnahead</span></a>
+      <nav aria-label="Site">
+        <ul>
+          <li><a href="/">Deadlines</a></li>
+          <li><a href="/archive/">Older deadlines</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="content">
+      <nav aria-label="Breadcrumb"><a href="/">All deadlines</a></nav>
+      <h1>New Flutter apps and updates must target API 36</h1>
+      <dl>
+        <dt>When</dt>
+        <dd><time datetime="2026-08-31">2026-08-31</time></dd>
+        <dt>Status</dt>
+        <dd><span class="badge badge-in-effect">In effect</span></dd>
+        <dt>Platform</dt>
+        <dd>Google Play</dd>
+        <dt>Who</dt>
+        <dd>Flutter phone and tablet apps submitted to Google Play whose Gradle script takes targetSdk from flutter.targetSdkVersion</dd>
+        <dt>What happens</dt>
+        <dd>Blocks new releases. New apps and app updates must target Android 16 (API level 36) or higher to be submitted to Google Play.</dd>
+        <dt>Extension</dt>
+        <dd>Until 2026-11-01: On request in Play Console</dd>
+      </dl>
+      <section aria-labelledby="fix">
+        <h2 id="fix">How to fix</h2>
+        <h3 id="fix-bare">Bare React Native</h3>
+        <p>For a React Native app that keeps its android and ios folders in the repository, Expo modules or not. Native changes go into those folders.</p>
+        <ul>
+          <li><strong>Gradle (native Android):</strong> Upgrade to Flutter 3.35 or later (table flutter-sdk-defaults), or set targetSdk = 36 in the app module.</li>
+        </ul>
+        <h3 id="fix-native">Native Android and iOS</h3>
+        <p>For an app built with Gradle or Xcode alone.</p>
+        <ul>
+          <li><strong>Gradle (native Android):</strong> Upgrade to Flutter 3.35 or later (table flutter-sdk-defaults), or set targetSdk = 36 in the app module.</li>
+        </ul>
+      </section>
+      <section aria-labelledby="sources">
+        <h2 id="sources">Sources</h2>
+        <ol>
+          <li>
+            <p><a href="https://support.google.com/googleplay/android-developer/answer/11926878">https://support.google.com/googleplay/android-developer/answer/11926878</a> (primary source, retrieved 2026-12-02)</p>
+            <blockquote cite="https://support.google.com/googleplay/android-developer/answer/11926878"><p>New apps and app updates must target Android 16 (API level 36) or higher to be submitted to Google Play</p></blockquote>
+          </li>
+          <li>
+            <p><a href="https://support.google.com/googleplay/android-developer/answer/11926878">https://support.google.com/googleplay/android-developer/answer/11926878</a> (primary source, retrieved 2026-12-02)</p>
+            <blockquote cite="https://support.google.com/googleplay/android-developer/answer/11926878"><p>You will be able to request an extension to November 1, 2026 if you need more time to update your app.</p></blockquote>
+          </li>
+          <li>
+            <p><a href="https://github.com/flutter/flutter/blob/3.50.1/packages/flutter_tools/templates/app/android-kotlin.tmpl/app/build.gradle.kts.tmpl">https://github.com/flutter/flutter/blob/3.50.1/packages/flutter_tools/templates/app/android-kotlin.tmpl/app/build.gradle.kts.tmpl</a> (secondary source, retrieved 2026-12-02)</p>
+            <blockquote cite="https://github.com/flutter/flutter/blob/3.50.1/packages/flutter_tools/templates/app/android-kotlin.tmpl/app/build.gradle.kts.tmpl"><p>targetSdk = flutter.targetSdkVersion</p></blockquote>
+          </li>
+        </ol>
+      </section>
+      <section aria-labelledby="verification">
+        <h2 id="verification">Verification</h2>
+        <dl>
+          <dt>Last verified</dt>
+          <dd><time datetime="2026-12-02">2026-12-02</time></dd>
+          <dt>Next check</dt>
+          <dd><time datetime="2026-12-09">2026-12-09</time></dd>
+        </dl>
+      </section>
+      <section aria-labelledby="history">
+        <h2 id="history">History</h2>
+        <ul>
+          <li><time datetime="2026-11-24">2026-11-24</time>: created</li>
+          <li><time datetime="2026-11-28">2026-11-28</time>: who it applies to says submitted to Google Play on any track</li>
+        </ul>
+      </section>
+    </main>
+    <footer>
+      <p><a href="/">warnahead</a> by <a href="https://github.com/guptaaman678">Aman Gupta</a>. Not affiliated with or endorsed by Google, Apple, Expo or GitHub.</p>
+      <p>A clean result means nothing warnahead can detect, not that nothing is due. Check the sources before you rely on a date.</p>
+      <p>Page views are counted on the server, without cookies or personal data.</p>
+      <ul class="links">
+        <li><a href="https://github.com/warnahead/action/blob/main/LICENSE.md">EULA</a></li>
+        <li><a href="https://github.com/warnahead/action/blob/main/DATA-TERMS.md">Data terms</a></li>
+        <li><a href="/data/v1/deadlines.json">Dataset (JSON)</a></li>
+        <li><a href="/feed.xml">Changes (Atom feed)</a></li>
+      </ul>
+    </footer>
+  </body>
+</html>

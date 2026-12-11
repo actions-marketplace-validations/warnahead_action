@@ -6,13 +6,13 @@ METHOD:PUBLISH
 X-WR-CALNAME:warnahead: All deadlines
 BEGIN:VEVENT
 UID:runtime/nodejs-18-eol
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20250430
 DTEND;VALUE=DATE:20250501
 SUMMARY:Node.js 18 reached end of life
 DESCRIPTION:What happens: End-of-life since 2025-04-30 in the Node.js relea
  se schedule.\nWho: Projects whose Node.js version (engines\, .nvmrc\, .nod
- e-version\, setup-node or eas.json) is 18.x\nLast verified 2026-11-24
+ e-version\, setup-node or eas.json) is 18.x\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/nodejs-18-eol/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -29,13 +29,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/nodejs-23-eol
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20250601
 DTEND;VALUE=DATE:20250602
 SUMMARY:Node.js 23 reached end of life
 DESCRIPTION:What happens: End-of-life since 2025-06-01 in the Node.js relea
  se schedule.\nWho: Projects whose Node.js version (engines\, .nvmrc\, .nod
- e-version\, setup-node or eas.json) is 23.x\nLast verified 2026-11-24
+ e-version\, setup-node or eas.json) is 23.x\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/nodejs-23-eol/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -52,13 +52,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/react-native-0.77-support
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20250612
 DTEND;VALUE=DATE:20250613
 SUMMARY:React Native 0.77 is unsupported
 DESCRIPTION:What happens: Unsupported since 2025-06-12: no new releases are
   to be expected.\nWho: Projects that resolve react-native 0.77.x\nLast ver
- ified 2026-11-24
+ ified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/react-native-0.77-support
  /
 STATUS:CONFIRMED
@@ -76,13 +76,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/react-native-0.78-support
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20250812
 DTEND;VALUE=DATE:20250813
 SUMMARY:React Native 0.78 is unsupported
 DESCRIPTION:What happens: Unsupported since 2025-08-12: no new releases are
   to be expected.\nWho: Projects that resolve react-native 0.78.x\nLast ver
- ified 2026-11-24
+ ified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/react-native-0.78-support
  /
 STATUS:CONFIRMED
@@ -99,14 +99,40 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:google-play/tv-target-api-2026
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20250831
+DTEND;VALUE=DATE:20250901
+SUMMARY:Google Play: New Android TV apps and updates must target API 34
+DESCRIPTION:What happens: New Android TV apps and app updates must target A
+ ndroid 14 (API level 34) or higher to be submitted to Google Play.\nWho: A
+ ndroid TV apps submitted to Google Play whose manifest requires the Androi
+ d TV feature\nLast verified 2026-12-02
+URL:https://warnahead.pages.dev/deadlines/google-play/tv-target-api-2026/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Android TV apps and updates must target API 34
+ : in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Android TV apps and updates must target API 34
+ : in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:runtime/react-native-0.79-support
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20251008
 DTEND;VALUE=DATE:20251009
 SUMMARY:React Native 0.79 is unsupported
 DESCRIPTION:What happens: Unsupported since 2025-10-08: no new releases are
   to be expected.\nWho: Projects that resolve react-native 0.79.x\nLast ver
- ified 2026-11-24
+ ified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/react-native-0.79-support
  /
 STATUS:CONFIRMED
@@ -124,13 +150,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/react-native-0.80-support
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20251210
 DTEND;VALUE=DATE:20251211
 SUMMARY:React Native 0.80 is unsupported
 DESCRIPTION:What happens: Unsupported since 2025-12-10: no new releases are
   to be expected.\nWho: Projects that resolve react-native 0.80.x\nLast ver
- ified 2026-11-24
+ ified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/react-native-0.80-support
  /
 STATUS:CONFIRMED
@@ -147,14 +173,43 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:github-actions/ndk-26-removal-2026
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20260112
+DTEND;VALUE=DATE:20260113
+SUMMARY:GitHub Actions: Android NDK 26 is removed from the GitHub runner im
+ ages
+DESCRIPTION:What happens: Android NDK 26 will be removed from all supported
+  images.\nWho: Android apps that pin NDK 26.3.11579264 and are built on a 
+ GitHub-hosted image without it (the removal started on 2026-01-12 and took
+  about 3 days). Gradle can install it during the build when its license is
+  accepted\; otherwise the build can fail.\nLast verified 2026-12-02
+URL:https://warnahead.pages.dev/deadlines/github-actions/ndk-26-removal-202
+ 6/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GitHub Actions: Android NDK 26 is removed from the GitHub runne
+ r images: in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GitHub Actions: Android NDK 26 is removed from the GitHub runne
+ r images: in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:runtime/react-native-0.81-support
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260211
 DTEND;VALUE=DATE:20260212
 SUMMARY:React Native 0.81 is unsupported
 DESCRIPTION:What happens: Unsupported since 2026-02-11: no new releases are
   to be expected.\nWho: Projects that resolve react-native 0.81.x\nLast ver
- ified 2026-11-24
+ ified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/react-native-0.81-support
  /
 STATUS:CONFIRMED
@@ -172,13 +227,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/react-native-0.82-support
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260407
 DTEND;VALUE=DATE:20260408
 SUMMARY:React Native 0.82 is unsupported
 DESCRIPTION:What happens: Unsupported since 2026-04-07: no new releases are
   to be expected.\nWho: Projects that resolve react-native 0.82.x\nLast ver
- ified 2026-11-24
+ ified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/react-native-0.82-support
  /
 STATUS:CONFIRMED
@@ -221,13 +276,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/nodejs-20-eol
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260430
 DTEND;VALUE=DATE:20260501
 SUMMARY:Node.js 20 reached end of life
 DESCRIPTION:What happens: End-of-life since 2026-04-30 in the Node.js relea
  se schedule.\nWho: Projects whose Node.js version (engines\, .nvmrc\, .nod
- e-version\, setup-node or eas.json) is 20.x\nLast verified 2026-11-24
+ e-version\, setup-node or eas.json) is 20.x\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/nodejs-20-eol/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -244,13 +299,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/nodejs-25-eol
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:Node.js 25 reached end of life
 DESCRIPTION:What happens: End-of-life since 2026-06-01 in the Node.js relea
  se schedule.\nWho: Projects whose Node.js version (engines\, .nvmrc\, .nod
- e-version\, setup-node or eas.json) is 25.x\nLast verified 2026-11-24
+ e-version\, setup-node or eas.json) is 25.x\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/nodejs-25-eol/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -267,13 +322,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/react-native-0.83-support
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
 SUMMARY:React Native 0.83 is unsupported
 DESCRIPTION:What happens: Unsupported since 2026-06-09: no new releases are
   to be expected.\nWho: Projects that resolve react-native 0.83.x\nLast ver
- ified 2026-11-24
+ ified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/react-native-0.83-support
  /
 STATUS:CONFIRMED
@@ -291,13 +346,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/react-native-0.84-support
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
 SUMMARY:React Native 0.84 is unsupported
 DESCRIPTION:What happens: Unsupported since 2026-08-11: no new releases are
   to be expected.\nWho: Projects that resolve react-native 0.84.x\nLast ver
- ified 2026-11-24
+ ified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/react-native-0.84-support
  /
 STATUS:CONFIRMED
@@ -314,8 +369,37 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:google-play/automotive-target-api-2026
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Google Play: New Android Automotive OS apps and updates must target
+  API 35
+DESCRIPTION:What happens: New Android Automotive OS apps and app updates mu
+ st target Android 15 (API level 35) or higher to be submitted to Google Pl
+ ay.\nWho: Android Automotive OS apps submitted to Google Play whose manife
+ st requires the Android Automotive OS feature\nExtension until 2026-11-01:
+  On request in Play Console\nLast verified 2026-12-02
+URL:https://warnahead.pages.dev/deadlines/google-play/automotive-target-api
+ -2026/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Android Automotive OS apps and updates must ta
+ rget API 35: in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Android Automotive OS apps and updates must ta
+ rget API 35: in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:google-play/billing-8-2026
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Google Play: New apps and updates must use Play Billing Library 8 o
@@ -324,7 +408,7 @@ DESCRIPTION:What happens: Existing apps still work\, but new apps and updat
  es must use supported versions: Play Billing Library 8 or later from Augus
  t 31\, 2026.\nWho: Android apps on Google Play that use the Play Billing L
  ibrary\nExtension until 2026-11-01: On request in Play Console\nLast verif
- ied 2026-11-24
+ ied 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/google-play/billing-8-2026/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -342,8 +426,66 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:google-play/flutter-target-api-2026-existing
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Google Play: Existing Flutter apps must target API 35 to stay avail
+ able to new users
+DESCRIPTION:What happens: Existing apps must target Android 15 (API level 3
+ 5) or higher to remain available to new users on devices running Android O
+ S higher than your app's target API level.\nWho: Flutter phone and tablet 
+ apps already published on Google Play whose Gradle script takes targetSdk 
+ from flutter.targetSdkVersion\nExtension until 2026-11-01: On request in P
+ lay Console\nLast verified 2026-12-02
+URL:https://warnahead.pages.dev/deadlines/google-play/flutter-target-api-20
+ 26-existing/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: Existing Flutter apps must target API 35 to stay a
+ vailable to new users: in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: Existing Flutter apps must target API 35 to stay a
+ vailable to new users: in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:google-play/flutter-target-api-2026-updates
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Google Play: New Flutter apps and updates must target API 36
+DESCRIPTION:What happens: New apps and app updates must target Android 16 (
+ API level 36) or higher to be submitted to Google Play.\nWho: Flutter phon
+ e and tablet apps submitted to Google Play whose Gradle script takes targe
+ tSdk from flutter.targetSdkVersion\nExtension until 2026-11-01: On request
+  in Play Console\nLast verified 2026-12-02
+URL:https://warnahead.pages.dev/deadlines/google-play/flutter-target-api-20
+ 26-updates/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Flutter apps and updates must target API 36: i
+ n 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Flutter apps and updates must target API 36: i
+ n 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:google-play/target-api-2026-existing
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Google Play: Existing apps must target API 35 to stay available to 
@@ -353,7 +495,7 @@ DESCRIPTION:What happens: Existing apps must target Android 15 (API level 3
  S higher than your app's target API level.\nWho: Android phone and tablet 
  apps already published on Google Play (Wear OS needs API 34\, Android TV A
  PI 33\, Android XR API 34\, Android Automotive OS API 32)\nExtension until
-  2026-11-01: On request in Play Console\nLast verified 2026-11-24
+  2026-11-01: On request in Play Console\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/google-play/target-api-2026-exist
  ing/
 STATUS:CONFIRMED
@@ -373,15 +515,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:google-play/target-api-2026-updates
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Google Play: New apps and updates must target API 36
 DESCRIPTION:What happens: New apps and app updates must target Android 16 (
  API level 36) or higher to be submitted to Google Play.\nWho: Android phon
- e and tablet apps published on Google Play (Wear OS and Android Automotive
+ e and tablet apps submitted to Google Play (Wear OS and Android Automotive
   OS need API 35\, Android TV and Android XR need API 34)\nExtension until 
- 2026-11-01: On request in Play Console\nLast verified 2026-11-24
+ 2026-11-01: On request in Play Console\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/google-play/target-api-2026-updat
  es/
 STATUS:CONFIRMED
@@ -395,6 +537,60 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Google Play: New apps and updates must target API 36: in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:google-play/wear-target-api-2026
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Google Play: New Wear OS apps and updates must target API 35
+DESCRIPTION:What happens: New Wear OS apps and app updates must target Andr
+ oid 15 (API level 35) or higher to be submitted to Google Play.\nWho: Wear
+  OS apps submitted to Google Play whose manifest requires the Wear OS feat
+ ure\nExtension until 2026-11-01: On request in Play Console\nLast verified
+  2026-12-02
+URL:https://warnahead.pages.dev/deadlines/google-play/wear-target-api-2026/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Wear OS apps and updates must target API 35: i
+ n 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Wear OS apps and updates must target API 35: i
+ n 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:google-play/xr-target-api-2026
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Google Play: New Android XR apps and updates must target API 34
+DESCRIPTION:What happens: New Android XR apps and app updates must target A
+ ndroid 14 (API level 34) or higher to be submitted to Google Play.\nWho: A
+ ndroid XR apps submitted to Google Play whose manifest requires the Androi
+ d XR feature\nExtension until 2026-11-01: On request in Play Console\nLast
+  verified 2026-12-02
+URL:https://warnahead.pages.dev/deadlines/google-play/xr-target-api-2026/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Android XR apps and updates must target API 34
+ : in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Android XR apps and updates must target API 34
+ : in 7 days
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
@@ -425,14 +621,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:github-actions/node20-actions
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:GitHub Actions: Actions declaring node20 now run on Node 24
 DESCRIPTION:What happens: Node 20 is no longer available on GitHub Actions 
  runners. Runners now use Node 24 for JavaScript actions.\nWho: JavaScript 
  actions whose action.yml declares runs.using node20\, on GitHub-hosted run
- ners\nLast verified 2026-11-24
+ ners\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/github-actions/node20-actions/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -450,14 +646,44 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:github-actions/ndk-28-removal-2026
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:GitHub Actions: Android NDK 28 is removed from the GitHub runner im
+ ages
+DESCRIPTION:What happens: Only workflows that explicitly use NDK 28 (via nd
+ kVersion or an NDK 28 path) are affected once it's removed.\nWho: Android 
+ apps that pin NDK 28.2.13676358 and are built on a GitHub-hosted image wit
+ hout it (Ubuntu and Windows since October 2026\; the macOS images still ha
+ d it on 2026-11-24). Gradle can install it during the build when its licen
+ se is accepted\; otherwise the build can fail.\nLast verified 2026-12-02
+URL:https://warnahead.pages.dev/deadlines/github-actions/ndk-28-removal-202
+ 6/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GitHub Actions: Android NDK 28 is removed from the GitHub runne
+ r images: in 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GitHub Actions: Android NDK 28 is removed from the GitHub runne
+ r images: in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:runtime/react-native-0.85-support
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:React Native 0.85 is unsupported
 DESCRIPTION:What happens: Unsupported since 2026-10-12: no new releases are
   to be expected.\nWho: Projects that resolve react-native 0.85.x\nLast ver
- ified 2026-11-24
+ ified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/react-native-0.85-support
  /
 STATUS:CONFIRMED
@@ -475,15 +701,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:github-actions/ubuntu-latest-26.04
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:GitHub Actions: ubuntu-latest moves to Ubuntu 26.04
 DESCRIPTION:What happens: ubuntu-latest moves from Ubuntu 24.04 to Ubuntu 2
  6.04: This change will be rolled out over a period of several weeks beginn
  ing October 19\, 2026. We plan to complete the migration by November 19\, 
- 2026.\nWho: GitHub-hosted x64 jobs on ubuntu-latest\nLast verified 2026-11
- -24
+ 2026.\nWho: GitHub-hosted x64 jobs on ubuntu-latest\nLast verified 2026-12
+ -02
 URL:https://warnahead.pages.dev/deadlines/github-actions/ubuntu-latest-26.0
  4/
 STATUS:CONFIRMED
@@ -501,13 +727,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:github-actions/macos-14-retirement
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:GitHub Actions: macOS 14 runner images are retired
 DESCRIPTION:What happens: GitHub Actions will fully retire all macOS 14 ima
  ges on November 2\, 2026.\nWho: GitHub-hosted jobs on macos-14\, macos-14-
- large or macos-14-xlarge\nLast verified 2026-11-24
+ large or macos-14-xlarge\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/github-actions/macos-14-retiremen
  t/
 STATUS:CONFIRMED
@@ -520,6 +746,33 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:GitHub Actions: macOS 14 runner images are retired: in 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:google-play/page-size-16kb-updates
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Google Play: App updates must support 16 KB memory pages
+DESCRIPTION:What happens: App updates that target Android 15 (API level 35)
+  or higher and do not support 16 KB memory page sizes on 64-bit devices ca
+ n't be released on Google Play.\nWho: Android phone and tablet apps submit
+ ted to Google Play that target API 35 or higher\nLast verified 2026-12-02
+URL:https://warnahead.pages.dev/deadlines/google-play/page-size-16kb-update
+ s/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: App updates must support 16 KB memory pages: in 30
+  days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: App updates must support 16 KB memory pages: in 7 
+ days
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
@@ -579,7 +832,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:github-actions/ubuntu-22.04-retirement
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:GitHub Actions: Ubuntu 22.04 runner images are retired on April 17\
@@ -587,7 +840,7 @@ SUMMARY:GitHub Actions: Ubuntu 22.04 runner images are retired on April 17\
 DESCRIPTION:What happens: Deprecation will begin on September 17th\, 2026 a
  nd the images will be fully unsupported by April 17th\, 2027.\nWho: GitHub
  -hosted jobs on ubuntu-22.04 or ubuntu-22.04-arm (brownouts fail some jobs
-  before the retirement)\nLast verified 2026-11-24
+  before the retirement)\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/github-actions/ubuntu-22.04-retir
  ement/
 STATUS:CONFIRMED
@@ -607,13 +860,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/nodejs-22-eol
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Node.js 22 reaches end of life
 DESCRIPTION:What happens: End-of-life on 2027-04-30 in the Node.js release 
  schedule.\nWho: Projects whose Node.js version (engines\, .nvmrc\, .node-v
- ersion\, setup-node or eas.json) is 22.x\nLast verified 2026-11-24
+ ersion\, setup-node or eas.json) is 22.x\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/nodejs-22-eol/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -630,7 +883,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:google-play/billing-9-2027
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Google Play: New apps and updates must use Play Billing Library 9 o
@@ -639,7 +892,7 @@ DESCRIPTION:What happens: Existing apps still work\, but new apps and updat
  es must use supported versions: Play Billing Library 9 or later from Augus
  t 31\, 2027.\nWho: Android apps on Google Play that use the Play Billing L
  ibrary\nExtension until 2027-11-01: On request in Play Console\nLast verif
- ied 2026-11-24
+ ied 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/google-play/billing-9-2027/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -657,15 +910,43 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:google-play/flutter-target-api-2027-updates
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Google Play: New Flutter apps and updates must target API 37
+DESCRIPTION:What happens: New and updated apps are required to target API l
+ evel 37 (Android 17): August 2027\, no day published yet.\nWho: Flutter ph
+ one and tablet apps submitted to Google Play whose Gradle script takes tar
+ getSdk from flutter.targetSdkVersion\nDate precision: Aug 2027\nLast verif
+ ied 2026-12-02
+URL:https://warnahead.pages.dev/deadlines/google-play/flutter-target-api-20
+ 27-updates/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Flutter apps and updates must target API 37: i
+ n 30 days
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Google Play: New Flutter apps and updates must target API 37: i
+ n 7 days
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:google-play/target-api-2027-updates
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:Google Play: New apps and updates must target API 37
 DESCRIPTION:What happens: New and updated apps are required to target API l
  evel 37 (Android 17): August 2027\, no day published yet.\nWho: Android ph
- one and tablet apps published on Google Play\nDate precision: Aug 2027\nLa
- st verified 2026-11-24
+ one and tablet apps submitted to Google Play\nDate precision: Aug 2027\nLa
+ st verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/google-play/target-api-2027-updat
  es/
 STATUS:CONFIRMED
@@ -684,13 +965,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/nodejs-24-eol
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20280430
 DTEND;VALUE=DATE:20280501
 SUMMARY:Node.js 24 reaches end of life
 DESCRIPTION:What happens: End-of-life on 2028-04-30 in the Node.js release 
  schedule.\nWho: Projects whose Node.js version (engines\, .nvmrc\, .node-v
- ersion\, setup-node or eas.json) is 24.x\nLast verified 2026-11-24
+ ersion\, setup-node or eas.json) is 24.x\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/nodejs-24-eol/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -707,13 +988,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:runtime/nodejs-26-eol
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;VALUE=DATE:20290430
 DTEND;VALUE=DATE:20290501
 SUMMARY:Node.js 26 reaches end of life
 DESCRIPTION:What happens: End-of-life on 2029-04-30 in the Node.js release 
  schedule.\nWho: Projects whose Node.js version (engines\, .nvmrc\, .node-v
- ersion\, setup-node or eas.json) is 26.x\nLast verified 2026-11-24
+ ersion\, setup-node or eas.json) is 26.x\nLast verified 2026-12-02
 URL:https://warnahead.pages.dev/deadlines/runtime/nodejs-26-eol/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
